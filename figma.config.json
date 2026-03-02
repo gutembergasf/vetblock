@@ -1,0 +1,11 @@
+{
+  "codeConnect": {
+    "include": [
+      "src/**/*.figma.tsx"
+    ],
+    "exclude": [
+      "node_modules/**",
+      "dist/**"
+    ]
+  }
+}
